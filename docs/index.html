@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+	<header>
+	  <img src="./logo.svg" alt="Folia logo" />
+	  <div style="margin-left:2rem;margin-top:0.5rem;">folia :: simple golang web app at ease</div>
+	</header>
+	<main>
+	  <h2>http application development "via media"</h2>
+	  <p>folia originally stems from the desire to have as little optional dependency as possible, even at the expense of potential speed-up with better libraries. with golang this means staying with <code>net/http</code> and <code>html/template</code>. <code>net/http</code> provides a good-enough route dispatcher, but the embedding of templates and static assets remains a hassle if done purely manually. </p>
+	  <p>and from attempts of removing this hassle folia is born.</p>
+	  <h2>how to get it</h2>
+	  <p>the code is hosted on <a href="https://github.com/bctnry/folia">github</a>.</p>
+	  <h2>how it works</h2>
+	  <p>folia provides the following functionalities at <b>build time</b>:</p>
+	  <ul>
+		<li>compile templates into one single module/archive (which can then be referenced from source code);</li>
+		<li>pack static assets into one single module/archive (which can then be either referenced from source code or unpacked at run time);</li>
+	  </ul>
+	  <p>unlike many other "full-fledged framework" which often takes over everything, folia works as an accompanying tool and does not intend to replace <code>net/http</code> and <code>html/template</code>.</p>
+	  <h2>how to build</h2>
+	  <p>it requires a working golang compiler (of course). it has been successfully built with go compiler 1.25.</p>
+	  <p>after obtaining the source code, run <code>go build cmd/main.go</code> at the root directory.</p>
+	  <h2>how to use</h2>
+	  <p>you can read the manual <a href="./manual.html">here</a>.</p>
+	</main>
+	<footer>
+	</footer>
+  </body>
+</html>
+

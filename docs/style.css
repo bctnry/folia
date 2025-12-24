@@ -1,0 +1,23 @@
+body {
+	box-sizing: border-box;
+	margin-top: 3rem;
+	margin-left: 3rem;
+	font-family: 'Nimbus Sans', 'Helvetica', 'Arial', sans-serif;
+}
+
+header img {
+	width: 30rem;
+}
+
+header {
+	letter-spacing: 0.5rem;
+	font-weight: bold;
+	margin-bottom: 3rem;
+}
+
+a { color: black; }
+
+main {
+	width: 640px;
+}
+
